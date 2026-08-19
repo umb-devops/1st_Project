@@ -1,0 +1,542 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*
+{
+    box-sizing: border-box;
+    font-family:'Rubik', sans-serif;
+    padding: 0;
+}
+header, .services, .about_us, .contact_us
+{
+    margin: 20px 40px;
+}
+h1
+{
+    position: relative;
+}
+h1::after
+{
+    content:"";
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background: linear-gradient(#79BC23, #53b758);
+    z-index: -2;
+    top: 80%;
+    left: -32px;
+    position: absolute
+}
+h1::before
+{
+    content:"";
+    height: 30px;
+    width: 30px;
+    background-color: #ffffff;
+    z-index: -1;
+    top: 32px;
+    left: -17px;
+    position: absolute;
+}
+p
+{
+    color: #999
+}
+h1, h3, h4, h5
+{
+    color:#4f4f4f
+}
+
+/* header */
+
+header
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.logo img
+{
+    position: absolute;
+}
+.text_logo
+{
+    position: absolute;
+    color: #4f4f4f;
+    font-size: 30px;
+    margin: 5px 0 0 40px;
+    font-weight: bold;
+}
+.header_link
+{
+    font-size: 13px;
+    margin: 0px 0px 0 185px;
+}
+header a
+{
+    text-decoration: none;
+    color: #999
+}
+header ul
+{
+    list-style: none
+}
+header li
+{
+    display: inline;
+    margin: 0 50px 0 0;
+}
+.ecologie_link
+{
+    margin:0
+}
+header a:hover
+{
+    color: #53b758;
+    font-size: 15px;
+    transition: 0.5s
+}
+header a:hover::after
+{
+    content:"";
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #f2f2f2;
+    position: absolute;
+    z-index: -1;
+    margin: 0 0 0 -90px;
+}
+.header_button
+{
+    width: 140px;
+    height: 40px;
+    border-radius: 25px;
+    box-shadow: 4px 1px 5px hsla(0, 0%, 0%, 0.5);
+    background: linear-gradient(#53B758, #79BC23);
+    text-align: center;
+    font-size: 14px;
+    transition: 0.1s;
+}
+.header_button:hover
+{
+    transform: scale(1.03)
+
+}
+.header_button p
+{
+    color: #ffff;
+    margin: 11px 4px 0 0
+}
+
+
+/* SECTION ECOLO_BOT */
+
+.ecolo_bot
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 40px 40px 0 40px;
+}
+.ecolo_bot_text
+{
+    width: 60%;
+}
+.ecolo
+{
+    color: #53B758;
+    font-size: 100px;
+    font-weight: 600;
+    display: inline-block;
+
+}
+.bot
+{
+    color:#4f4f4f;
+    font-size: 100px;
+    font-weight: 600;
+    display: inline-block;
+}
+.ecolo_bot_button
+{
+    width: 140px;
+    height: 40px;
+    border-radius: 25px;
+    box-shadow: 4px 1px 5px hsla(0, 0%, 0%, 0.5);
+    background: linear-gradient(#53B758, #79BC23);
+    text-align: center;
+    font-size: 14px;
+    transition: 0.1s;
+}
+.ecolo_bot_button:hover
+{
+    transform: scale(1.03)
+}
+.ecolo_bot_button p
+{
+    color: #ffff;
+    margin: 11px 0px 0px 9px;
+    position: absolute;
+}
+.ecolo_bot_image
+{
+    border-radius: 25px;
+    box-shadow: 4px 1px 5px hsla(0, 0%, 0%, 0.5);
+}
+.ecolo_bot_image:hover
+{
+    transform: scale(1.01);
+}
+
+/* Section SERVICES */
+
+.services h1
+{
+    font-size: 50px;
+    margin-bottom: 0;
+}
+.services_first_p
+{
+    font-size: small;
+    margin-top: 0;
+}
+.services_container
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.services_container a div
+{
+    width: 140px;
+    height: 40px;
+    border-radius: 25px;
+    box-shadow: 4px 1px 5px hsla(0, 0%, 0%, 0.5);
+    background: linear-gradient(#53B758, #79BC23);
+    text-align: center;
+    font-size: 14px;
+}
+.contact_us_button:hover
+.services_container a div:hover, .services_container_items:hover, .about_us_container_items:hover, .contact_us_image:hover, .contact_us_button:hover
+{
+    transform: scale(1.05);
+}
+.about_us_container_items:hover
+{
+    transition: 1s;
+
+}
+.services_container_items
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 223px;
+    height: 250px;
+    box-shadow: 0 0 25px hsla(0, 0%, 0%, 0.1);
+    border-radius: 20px;
+    padding: 25px 0 25px 0;
+    margin-top: 15px;
+}
+.services_container_items img
+{
+    width: 70px;
+    height: 70px;
+}
+.services_container_items h5
+{
+    margin: 0;
+}
+.services_container_items p
+{
+    position: relative;
+    margin: -10px 0 10px 0;
+}
+.services_container_items a
+{
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+}
+.services_container_items span
+{
+    position: absolute;
+    margin: 4px 0px 0px -70px;
+}
+
+/* Section about_us */
+
+.about_us h1
+{
+    font-size: 50px;
+    text-transform: uppercase;
+}
+.about_us_container_number
+{
+    font-size: 110px;
+    color:#79BC23;
+    margin: 0;
+    font-weight:600
+}
+.about_us_container_items
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+.about_us_second_container
+{
+    display:flex;
+}
+.about_us_third_container
+{
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+    position: relative;
+}
+.about_us_third_container p, h3
+{
+    margin: 0
+}
+
+/* CONTACT_US SECTION */
+
+.contact_us h1
+{
+    font-size: 50px;
+}
+.contact_us_container
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+form
+{
+    display: flex;
+    flex-direction: column;
+    width: 40%
+}
+form input
+{
+    margin: 10px 0 10px 0;
+    width: 100%;
+    height: 50px;
+    border-radius: 50px;
+    background-color: #f2f2f2;
+    padding-left: 10px;
+    border-style: none;
+}
+textarea
+{
+    border-radius: 20px;
+    background-color: #f2f2f2;
+    padding-left: 10px;
+    padding-top: 4px;
+    border-style: none;
+    resize: none
+}
+.contact_us_image img
+{
+    border-radius: 50px;
+    object-fit: cover;
+
+}
+.contact_us_image
+{
+    width: 55%;
+}
+
+.contact_us_button
+{
+    border-radius: 25px;
+    box-shadow: 10px 10px 5px hsla(0, 0%, 0%, 0.5);
+    background: linear-gradient(#53B758, #79BC23);
+    color: white;
+}
+
+/* FOOTER */
+
+footer
+{
+    background-color: #4f4f4f;
+    text-align: center;
+    height: 40px;
+    color: white;
+    margin-top: 80px;
+    padding-top: 10px;
+    font-size: 14px;  
+    margin-left: 0;
+    margin-top: 0; 
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 628px)
+{   
+    /* HEADER */
+
+    header
+    {
+        display: flex;
+        justify-content: space-between;
+        margin: 10px 20px;
+    }
+    .text_logo
+    {
+        font-size: 15px;
+        margin: 9px 0px 0px 30px;
+        position: absolute;
+    }
+    .logo img
+    {
+        height: 30px;
+        width: 30px
+    }
+    .header_button, .header_link
+    {
+        display: none
+    }
+    .button_responsive
+    {
+        display: flex;
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        justify-content: space-between;
+        align-items: center;
+        overflow: hidden;
+    }
+    .button_responsive span
+    {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        justify-content: space-between
+    }
+    .button_responsive span div
+    {
+        height: 11px;
+        width: 11px;
+        background-color: #53b758;
+        border-radius: 6px;
+    }
+
+    /* ECOLO_BOT */
+
+    .ecolo_bot
+    {
+        display: flex;
+        flex-direction: column-reverse;
+        margin: 20px 20px;
+    }
+    .ecolo_bot_image_div
+    {
+        height: 350px;
+        background-image: url(/images/img1.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        border-radius: 20px;
+        margin-top: 20px;
+        margin-bottom: 5px;
+    }
+    .ecolo_bot_image
+    {
+        display: none
+    }
+    .ecolo, .bot
+    {
+        font-size: 60px;
+        display: inline;
+    }
+    .ecolo_bot h4
+    {
+        font-size: 15px;
+        margin-top: 0;
+        margin-bottom: 5px;
+    }
+    .ecolo_bot_text
+    {
+        width: 100%;
+        font-size: 11px;
+    }
+    
+    /* SERVICE_SECTION */
+
+    .services
+    {
+        margin: 10px 20px;
+    }
+    .services h1, .about_us h1, .contact_us h1
+    {
+        font-size: 20px;
+        margin: 45px 0px 30px 25px
+    }
+    .services_container
+    {
+        width: 100%;
+    }
+    .services_container
+    {
+        width:100%
+    }
+    .services_container_items
+    {
+        width: 100%
+    }
+    .services_first_p
+    {
+        font-size: 11px;
+        margin-right: 50px
+    }
+
+    /* ABOUT_US SECTION */
+
+    .about_us_third_container h1
+    {
+        font-size: 50px
+    }
+    .about_us_third_container h3
+    {
+        font-size: 12px
+    }
+    .about_us_third_container p
+    {
+        font-size: 10px
+    }
+    .about_us_container_number
+    {
+        font-size: 50px;
+        position: relative;
+        margin: 15px 5px 0px 0;
+    }
+    .about_us
+    {
+        margin: 10px 20px
+    }
+
+    /* ABOUT_US SECTION */
+    
+    .contact_us
+    {
+        margin-left: 20px;
+        margin-right: 20px
+    }
+    .contact_us_image
+    {
+        display: none
+    }
+    .contact_us_container
+    {
+        width: 100%
+    }
+    form
+    {
+        width: 100%
+    }
+    form input
+    {
+        height: 50px;
+        width: 100%
+    }
+}
